@@ -32,6 +32,14 @@ IBGE_POP = (
     "https://servicodados.ibge.gov.br/api/v3/agregados/6579/"
     "periodos/2026/variaveis/9324?localidades=N6%5Ball%5D"
 )
+# Cloudflare WAF devolve 403 para o User-Agent antigo
+# "FibraNoMunicipio/1.0 (dados abertos; site estático local)"
+# (página "Sorry, you have been blocked" em ibge.gov.br). O formato
+# product/version (+url) identifica o diretório e passou a responder 200.
+USER_AGENT = (
+    "FibraNoMunicipio/1.0 "
+    "(+https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/)"
+)
 ACESSOS_PAGE = "https://dados.gov.br/dados/conjuntos-dados/acessos---banda-larga-fixa"
 RQUAL_PAGE = "https://dados.gov.br/dados/conjuntos-dados/indicadores-de-qualidade-dos-servicos--rqual"
 SELOS_PAGE = "https://dados.gov.br/dados/conjuntos-dados/qualidade---selos-de-qualidade-e-ndice-de-qualidade-dos-servios---iqs"
@@ -149,7 +157,7 @@ def download(url: str, dest: Path, force: bool = False) -> Path:
         print(f"  reuse {dest} ({dest.stat().st_size} bytes)")
         return dest
     print(f"  download {url} -> {dest}")
-    req = urllib.request.Request(url, headers={"User-Agent": "FibraNoMunicipio/1.0 (dados abertos; site estático local)"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=600) as r, open(dest, "wb") as f:
         while True:
             chunk = r.read(1024 * 1024)
