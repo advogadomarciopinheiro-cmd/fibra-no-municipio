@@ -777,6 +777,18 @@ def dump_json(path: Path, obj) -> None:
     print(f"  wrote {path} ({path.stat().st_size} bytes)")
 
 
+def resolve_published(published_path: Path, starter: list[str]) -> list[str]:
+    """Preserve already published municipalities when refreshing official data.
+
+    --refresh only forces re-download of Anatel/IBGE files. It must not reset
+    published.json to the starter set.
+    """
+    if published_path.exists():
+        prev = json.loads(published_path.read_text(encoding="utf-8"))
+        return list(dict.fromkeys(list(prev.get("ibge") or []) + list(starter)))
+    return list(starter)
+
+
 def main(argv: list[str] | None = None) -> int:
     force = "--refresh" in (argv or sys.argv[1:])
     DATA_RAW.mkdir(parents=True, exist_ok=True)
@@ -857,13 +869,7 @@ def main(argv: list[str] | None = None) -> int:
         month, munics, prest, densidade, pop, rqual_month, rqual, selos_ano, selos, source_meta
     )
 
-    published_path = DATA_PROCESSED / "published.json"
-    if published_path.exists() and not force:
-        prev = json.loads(published_path.read_text(encoding="utf-8"))
-        # keep already published, ensure starter is included
-        published = list(dict.fromkeys(list(prev.get("ibge", [])) + starter))
-    else:
-        published = list(starter)
+    published = resolve_published(DATA_PROCESSED / "published.json", starter)
 
     meta["n_publicados"] = len(published)
     dump_json(DATA_PROCESSED / "meta.json", meta)
