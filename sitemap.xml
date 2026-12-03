@@ -51,6 +51,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/municipio/serra-es/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/municipio/aparecida-de-goiania-go/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/municipio/porto-velho-ro/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/municipio/campos-dos-goytacazes-rj/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/01-net-servicos-de-comunicacao-e-comercio-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/085net-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/1-click-telecom/</loc></url>
@@ -326,6 +327,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/b7x-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/bahiaweb-tecnologia/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/baiana-net-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/banda-larga/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/barion-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/barreiras-net/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/baruque-reobth-ltda/</loc></url>
@@ -460,11 +462,13 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cdi-net/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cdl-comunicacao-e-tecnologia-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cea-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cecel-net/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cednet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/celerix-tecnologia-de-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/celertech-solucoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/cenap-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/center-conection-informatica/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/centersat-telecomunicacoes/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/central-de-comunicacao-e-tecnologia/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/central-dos-presentes/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/central-net/</loc></url>
@@ -819,6 +823,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/esatel-digital/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/esm-net-informatica-eletrotec/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/espaco-link/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/essencial/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/estar-on-internet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/esternet-com/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/esternet-fibra/</loc></url>
@@ -927,6 +932,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibramais-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibramar/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibranet/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibranet-internet-banda-larga/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibranet-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibranetbr-tecnologia/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/fibranex/</loc></url>
@@ -1033,6 +1039,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g-link/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g-m-engenharia-de-projetos-e-telecomunicacoes/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g-pasi-servicos-de-comunicacao-multimidia-ltda/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g-r-g-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g-v-r-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g10-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/g12-telecom/</loc></url>
@@ -1183,6 +1190,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/gvt/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/gwg-telco/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/gynfibra/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/h-b-net-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/h-e-telecon/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/h-n-a-conecta/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/h2g-tecnologia/</loc></url>
@@ -1226,6 +1234,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hipernet-servicos/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hit-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hj-net/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hm-web-internet-fibra-optica/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hmr-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/hnet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/holborn-fiber-ltda/</loc></url>
@@ -1315,6 +1324,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inet-telecom-e-informatica/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inet-telecomunicoes/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inetvip-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inf-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infarnet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infiber-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infinit-esmeraldas/</loc></url>
@@ -1329,6 +1339,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infinyt-alpha/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/info-tel/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infoco-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infoline-banda-larga/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infolink-telecom-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infomaisnet-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infonet-rio/</loc></url>
@@ -1355,6 +1366,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/infrateam-conect/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inno-tec/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/innova-net/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/innova-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inorpel-industria-nordestina-de-produtos-eletricos-ltda-epp/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inotec/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/inova-fibra/</loc></url>
@@ -1441,6 +1453,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/isp-group/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/isp-plus-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/isp-premium-telecom-s-a/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/isp-servicos/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/ispcorp/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/ispkf-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/ispx-solucoes-em-telecomunicacoes/</loc></url>
@@ -1645,6 +1658,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-barato-com-telecomunicacoes-eireli/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-brasil-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-ceara-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-connect-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-digital/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-net/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/link-net-banda-larga-eireli-me/</loc></url>
@@ -2121,6 +2135,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-link-connect/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-net-banda-larga/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-net-fibra/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-net-informatica-e-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-sat/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/new-telecom-ltda/</loc></url>
@@ -2198,6 +2213,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novainfo-telecom-ltda-me/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novalink-internet-sempre-conectado/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novanet/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novanet-fibra-optica/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novanet-sp-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novanet-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/novatel-telecom/</loc></url>
@@ -2401,6 +2417,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/primos-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/priston-net/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/procergs-centro-de-tecnologia-da-informacao-e-comunicacao-do-estado-do-rio-grande-do-sul/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/prolink/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/pronet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/pronto-net-ltda-epp/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/prontonet-telecom/</loc></url>
@@ -2736,6 +2753,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speednet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speednet-acara/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speednet-telecom/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speedtv-telecomunicacoes/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speedwan-comunicacoes-e-multimidia/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speedy-fiber/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/speedy-way/</loc></url>
@@ -2977,6 +2995,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/uall-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/uau-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/uaubr/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/ubbinet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/ubik-do-brasil-solucoes-em-tecnologia-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/uct/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/uel-fibra/</loc></url>
@@ -3158,6 +3177,7 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vivanete-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vivas-telecomunicacoes-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vivo/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vix-solucoes-em-internet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vixnet/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vmax-digital/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vn-telecom/</loc></url>
@@ -3170,9 +3190,11 @@
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voe-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voe-total-fibra-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voenet/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voga-fiber/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voice-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/volker-telecom-ltda/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/volplink/</loc></url>
+  <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voltec-empreendimentos/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voltsnet-telecom/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/vooa-internet-para-sempre/</loc></url>
   <url><loc>https://advogadomarciopinheiro-cmd.github.io/fibra-no-municipio/prestadora/voonyx-networks/</loc></url>
